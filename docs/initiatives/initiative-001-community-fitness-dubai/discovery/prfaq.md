@@ -2,7 +2,7 @@
 title: PRFAQ — Community fitness platform for Dubai
 status: draft
 created: 2026-10-07
-updated: 2026-11-22
+updated: 2026-12-07
 ---
 
 # PRFAQ — Community fitness platform for Dubai
@@ -41,6 +41,9 @@ It replaces the website clubs are already building for themselves, and adds RSVP
 
 **Is this just another app I'll forget?**
 The value is in the session loop: a reminder, who's going, photos afterwards and a streak. Browsing is only the first step. Retention is a hypothesis the pilot must test.
+
+**How is this different from Playtomic, ClassPass or Timeleft?**
+Playtomic books you a court. ClassPass sells credits for a class with whoever turns up. Timeleft matches you with strangers for one dinner. Ryze Club finds you your people: a club you join, the same faces every week, and the host who knows your name. You see who's going before you book, pay one clear price per session, and there's no subscription or credits. Running, padel, book clubs, supper clubs and dance sit in one app, so the people you meet at one can bring you to another.
 
 **Will the listings be accurate?**
 Clubs update their own page and the platform curates by hand at the start. Every listing shows when it was last confirmed. Data freshness is the biggest operational risk.
@@ -85,6 +88,38 @@ About 30 hand-picked run and community padel clubs, Dubai-wide, on a mobile-firs
 
 **How does the money work?**
 Members pay through Ziina straight into the host's account. Ryze keeps 10% of a club's price for members who found the club through Ryze, and 5% for members who joined from the organiser's own invite link (D60). It never holds session money. Private games and events with friends add a flat AED 3 per guest on top, so the organiser gets their full share back. How Ryze collects its 10% (a split at payment or a monthly invoice) is still open.
+
+**What do comparable apps in Europe and Asia teach us, and what do we do differently?**
+Researched 7 December 2026. Sources are in the claim ledger.
+
+| Model | Examples | What they do | What Ryze does differently |
+|---|---|---|---|
+| Booking app taking a cut | Playtomic (Spain, 65+ countries), Playo (India) | Book a court or venue. The venue is the customer | Lists groups of people, not venues |
+| Free organiser tools, self-serve hosts | Footy Addicts (UK), Heylo (US, UK), Meetup | Tools for clubs people already belong to; hosts organise outside the app | Helps people find a club, and keeps booking, payment, levels and reliability inside the app |
+| Operator runs its own events | CeleBreak (Spain, Germany, Dubai), Timeleft (France, worldwide), Trevari (Korea) | Runs every game, dinner or book club itself and collects the money | Anyone can host, and the host is paid at booking |
+| Multi-venue subscription | Urban Sports Club (Germany), ClassPass | One membership and credits for many studios | One price per session, no credits, the same people each week |
+
+**Six things none of them combines:**
+
+1. **A fee that's fair to hosts (D60).** 10% on members Ryze found, 5% on members the host brought.
+2. **The host is paid at booking (D47, D60).** Money goes straight to the host's Ziina account, and Ryze never holds it.
+3. **Clubs and Plans in one app (D57).** Regular clubs, plus one-off plans with new people or just mates. Shared costs add AED 3 per person, so the organiser gets their whole share back.
+4. **Trust for meeting strangers (D49, D50, D53, D54).** Ask to join, attendance records, host reviews and levels per activity.
+5. **Mind, Body and Soul together.** Timeleft only raised use from 1.4 to 2.2 experiences per member a month once it added running and drinks. Ryze starts with that range.
+6. **Built for people new to Dubai.** Ladies-only sessions, early-morning sessions and a five-minute week for hosts (D30).
+
+**Where Ryze is the same:** the booking fee is Playtomic's model, and running its own clubs at launch would be CeleBreak's or Trevari's. No feature is hard to copy.
+
+**The lasting advantage, if it comes:** the most hosts in Dubai, a record of who turns up, and members' streaks, friends and regular clubs.
+
+**The risk:** each comparable won by doing one thing well (courts, football, dinners or books). Breadth is Ryze's difference and its biggest risk. Launch narrow (3 areas, about 15 hosts, mostly Body and Soul) and widen once those clubs fill.
+
+**Lessons to carry:**
+- A 10% fee is realistic: Playtomic takes about 8% of bookings and says it is profitable.
+- Users alone don't mean revenue: Playo has millions of users and little revenue.
+- People pay for structured belonging, so a paid book club can work when it adds a host, a format and a commitment (Trevari).
+- Grow city by city on revenue: Timeleft cut from 320 cities to 200 after growing too fast.
+- Companies are a large channel (Urban Sports Club, CeleBreak for business).
 
 **What is explicitly not in V1?**
 Coaches, dietitians, 1:1 sessions, supplements, ads, a general social feed, comments, messaging, a native app, credential or licence checks, and medical or nutrition advice.
@@ -134,3 +169,10 @@ See the success signals in `concept-verdict.md`.
 | Self-reported levels are honest enough to match on | Assumed | Watch "would play again" answers and reports after games |
 | A lower 5% fee on members organisers bring themselves stops them moving those members off Ryze | Assumed | Compare paid bookings per club before and after; watch check-ins without bookings |
 | Members will add friends and invite them to plans | Unproven | Share of plans with at least one friend invited in the pilot |
+| A booking fee near 10% can sustain a sports booking app | Supported (company figures) | Playtomic: about €29–34M net revenue in 2025 on $400M+ of bookings, growing and profitable by its own account ([Fitt Insider](https://insider.fitt.co/press-release/playtomic-raises-over-e5-1-million-thanks-to-the-support-of-its-community/), [CB Insights](https://www.cbinsights.com/company/playtomic/financials)) |
+| Large user numbers don't guarantee revenue | Supported (estimate) | Playo: about 5M users, about Rs 20.5 crore revenue in FY25 (aggregator estimate, [Indian Startup Times](https://www.indianstartuptimes.com/startup-deep-dive/playo-deep-dive/)) |
+| Self-serve hosts can run a community at scale | Supported (company figures) | Footy Addicts: thousands of volunteer hosts, 100,000+ players ([Footy Addicts](https://footyaddicts.com/about), [blog](https://blog.footyaddicts.com/?p=736)) |
+| People pay for structured social belonging | Supported (company figures) | Timeleft: €18M a year in subscription revenue and 150,000 people a month (CEO interview, [Substack](https://timfrin.substack.com/p/inside-timelefts-journey-to-connecting)); Trevari: paid book clubs at 190,000–290,000 won a season, 50%+ re-registered before Covid ([Korea JoongAng Daily](https://www.koreajoongangdaily.com/business/trevari-turns-pages-and-a-profit/10253366), [Asia Economy](https://www.asiae.co.kr/en/article/2020111907073540777)) |
+| No comparable app charges hosts less for members they bring themselves | Assumed | Checked Playtomic, Heylo, Footy Addicts, CeleBreak, Timeleft, Trevari and Urban Sports Club only ([Heylo fees](https://www.heylo.com/help/platform-and-processing-fees)) |
+| Members want Mind, Body and Soul in one app rather than one app per activity | Unproven | Share of members who book in more than one pillar in the pilot. Timeleft's move from 1.4 to 2.2 experiences a month after adding activities is indirect support |
+| Companies will pay for staff to join clubs | Weakly supported | Urban Sports Club sold to Wellhub in 2025 at about $600M with a large company channel ([Invest in Berlin](https://www.invest-in.berlin/n/berlins-urban-sports-club-sold-for-600m-to-wellhub/)); CeleBreak sells company tournaments ([CeleBreak](https://celebreak.com/business/)) |
