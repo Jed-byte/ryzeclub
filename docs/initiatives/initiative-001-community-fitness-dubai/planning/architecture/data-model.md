@@ -1,6 +1,6 @@
 ---
 title: Data model (ERD) — Ryze Club V1
-status: draft, for founder review
+status: approved by founder 2026-12-08
 date: 2026-12-08
 covers: PRD-001 (FR-1 to FR-36), decisions D16, D20, D23, D26, D28, D33, D34, D37, D38
 ---
@@ -470,11 +470,16 @@ Nothing in the design needs to change shape between these stages. Scaling means 
 | Payments | `payments` referencing `session_attendees`. Today only `clubs.payment_url` links out |
 | Push notifications | A `push` channel already exists in `outbound_messages`. Add `device_tokens` |
 
-## 8. Questions for the founder
+## 8. Decisions
 
-1. **Mind, Body and Soul pillars.** The prototype groups sports into pillars and includes chess, books, painting and pottery. The PRD launch scope is running, padel and yoga/pilates. Should the pillars and non-sport clubs stay in the model? I've kept `activity_pillars` because it costs nothing.
-2. **Women-only clubs.** The prototype has a "who" filter. I've modelled it as `clubs.women_only`. Is a yes/no enough, or will there be other groups (for example, over-50s)?
-3. **Payments.** The prototype shows Ziina and Stripe. V1 doesn't take payments (D2). I've modelled only an external `payment_url`. Is that right?
-4. **Who counts as attended.** I've assumed the organiser's check-in wins when it exists, and "I went" counts otherwise (D12). Is that right?
-5. **Streak week.** I've assumed a streak week runs Monday to Sunday in the club's city time. Some UAE users think of the week as starting Saturday or Sunday. Which do you want?
-6. **Abu Dhabi.** The model supports it now. Does the pilot launch with Dubai only (`cities.is_live`)?
+Answered by the founder on 2026-12-08 (D39 to D42):
+
+1. **Pillars stay.** `activity_pillars` (Mind, Body, Soul) and non-sport clubs such as chess and books stay in the model.
+2. **A streak week runs Monday to Sunday** in the club's city time.
+3. **The pilot is Dubai only.** Abu Dhabi stays in the data with `cities.is_live = false`, and its clubs are not listed.
+4. **The organiser's check-in wins.** "I went" counts only when the organiser hasn't checked the session in.
+
+Defaults used until the founder says otherwise:
+
+5. Women-only is a yes/no (`clubs.women_only`).
+6. V1 takes no payments; a club can link out with `clubs.payment_url` (D2).
