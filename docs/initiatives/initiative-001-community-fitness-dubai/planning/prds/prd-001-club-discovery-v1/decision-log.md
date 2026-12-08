@@ -58,3 +58,4 @@ parent: prd.md
 | D41 | 2026-12-08 | The pilot is Dubai only; Abu Dhabi is kept in the data but not listed | Decision | Founder | Answers the open question on Abu Dhabi |
 | D42 | 2026-12-08 | When the organiser has checked a session in, their check-in decides attendance; otherwise the member's "I went" counts | Decision | Founder | Refines D12 |
 | D43 | 2026-12-08 | No payments in the app; an organiser can add their club's own payment link, and members are sent there | Decision | Founder | Keeps D2 |
+| D44 | 2026-12-08 | "Ladies only" is a single on/off setting on a club for now | Decision | Founder | Other "who it's for" labels can come later |

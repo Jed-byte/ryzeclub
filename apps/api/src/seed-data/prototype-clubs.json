@@ -1,0 +1,1202 @@
+[
+  {
+    "key": "mdr",
+    "name": "Marina Dawn Runners",
+    "sport": "running",
+    "area": "Marina",
+    "levels": [
+      "new",
+      "some",
+      "regular"
+    ],
+    "priceAed": 0,
+    "priceNote": null,
+    "levelNote": "Pace groups from 5:00 to 7:00 per km",
+    "description": "Three early runs a week along Marina Walk, with a slow group that nobody gets dropped from. Coffee after on Saturdays.",
+    "whatToBring": "Water. Lights are on along the route.",
+    "ladiesOnly": false,
+    "setting": "outdoor",
+    "schedule": [
+      {
+        "weekday": 2,
+        "time": "05:45",
+        "title": "Intervals",
+        "note": "All paces",
+        "place": "Marina Walk, by Pier 7",
+        "capacity": null
+      },
+      {
+        "weekday": 4,
+        "time": "05:45",
+        "title": "5 km easy",
+        "note": "6:30–7:00 per km",
+        "place": "Marina Walk, by Pier 7",
+        "capacity": null
+      },
+      {
+        "weekday": 6,
+        "time": "06:30",
+        "title": "Long run",
+        "note": "10–16 km",
+        "place": "Marina Walk, by Pier 7",
+        "capacity": null
+      }
+    ]
+  },
+  {
+    "key": "pbr",
+    "name": "Palm Boardwalk Run Crew",
+    "sport": "running",
+    "area": "Palm",
+    "levels": [
+      "some",
+      "regular"
+    ],
+    "priceAed": 0,
+    "priceNote": null,
+    "levelNote": "5:00–6:00 per km",
+    "description": "Out-and-back runs on the Palm boardwalk at a steady pace. Best if you can already run 5 km without stopping.",
+    "whatToBring": "Water and a head torch for evening runs.",
+    "ladiesOnly": false,
+    "setting": "outdoor",
+    "schedule": [
+      {
+        "weekday": 1,
+        "time": "19:30",
+        "title": "8 km steady",
+        "note": "5:30 per km",
+        "place": "Boardwalk, west entrance",
+        "capacity": null
+      },
+      {
+        "weekday": 5,
+        "time": "06:15",
+        "title": "10 km",
+        "note": "Two pace groups",
+        "place": "Boardwalk, west entrance",
+        "capacity": null
+      }
+    ]
+  },
+  {
+    "key": "dbr",
+    "name": "Downtown Boulevard Runners",
+    "sport": "running",
+    "area": "Downtown",
+    "levels": [
+      "new",
+      "some"
+    ],
+    "priceAed": 0,
+    "priceNote": null,
+    "levelNote": "Walk-run and easy pace",
+    "description": "A friendly loop of the Boulevard. The Wednesday session has a walk-run group for people starting out.",
+    "whatToBring": "Water.",
+    "ladiesOnly": false,
+    "setting": "outdoor",
+    "schedule": [
+      {
+        "weekday": 3,
+        "time": "06:00",
+        "title": "Walk-run",
+        "note": "Beginners",
+        "place": "Boulevard, by the fountain steps",
+        "capacity": null
+      },
+      {
+        "weekday": 0,
+        "time": "06:30",
+        "title": "5 km social",
+        "note": "Easy pace",
+        "place": "Boulevard, by the fountain steps",
+        "capacity": null
+      }
+    ]
+  },
+  {
+    "key": "hpr",
+    "name": "Hills Park Run Social",
+    "sport": "running",
+    "area": "Dubai Hills",
+    "levels": [
+      "new",
+      "some",
+      "regular"
+    ],
+    "priceAed": 0,
+    "priceNote": null,
+    "levelNote": "All paces",
+    "description": "Saturday laps of the park loop followed by breakfast. Buggies and dogs welcome.",
+    "whatToBring": "Water.",
+    "ladiesOnly": false,
+    "setting": "outdoor",
+    "schedule": [
+      {
+        "weekday": 6,
+        "time": "06:30",
+        "title": "Park laps",
+        "note": "All paces",
+        "place": "Dubai Hills Park, main gate",
+        "capacity": null
+      },
+      {
+        "weekday": 2,
+        "time": "18:30",
+        "title": "Sunset 5 km",
+        "note": "Easy",
+        "place": "Dubai Hills Park, main gate",
+        "capacity": null
+      }
+    ]
+  },
+  {
+    "key": "jps",
+    "name": "JVC Padel Social",
+    "sport": "padel",
+    "area": "JVC",
+    "levels": [
+      "new",
+      "some"
+    ],
+    "priceAed": 60,
+    "priceNote": "court share",
+    "levelNote": "Beginner to lower intermediate",
+    "description": "Rotating doubles so you play with everyone. Come alone; partners are mixed on the night.",
+    "whatToBring": "A racket if you have one. Spares are available.",
+    "ladiesOnly": false,
+    "setting": "indoor",
+    "schedule": [
+      {
+        "weekday": 0,
+        "time": "19:00",
+        "title": "Social mixer",
+        "note": "Mixed level",
+        "place": "JVC Community Courts, court 3",
+        "capacity": 16
+      },
+      {
+        "weekday": 3,
+        "time": "20:00",
+        "title": "Beginner night",
+        "note": "New players",
+        "place": "JVC Community Courts, court 3",
+        "capacity": 12
+      }
+    ]
+  },
+  {
+    "key": "jpm",
+    "name": "Jumeirah Padel Mixers",
+    "sport": "padel",
+    "area": "Jumeirah",
+    "levels": [
+      "some",
+      "regular"
+    ],
+    "priceAed": 70,
+    "priceNote": "court share",
+    "levelNote": "Intermediate",
+    "description": "Competitive but friendly doubles. Winners move up a court.",
+    "whatToBring": "Your own racket.",
+    "ladiesOnly": false,
+    "setting": "outdoor",
+    "schedule": [
+      {
+        "weekday": 2,
+        "time": "20:00",
+        "title": "King of the court",
+        "note": "Intermediate",
+        "place": "Beach Road Padel, courts 1–3",
+        "capacity": 12
+      },
+      {
+        "weekday": 5,
+        "time": "18:00",
+        "title": "Friday ladder",
+        "note": "Intermediate",
+        "place": "Beach Road Padel, courts 1–3",
+        "capacity": 12
+      }
+    ]
+  },
+  {
+    "key": "mpb",
+    "name": "Mirdif Padel Beginners",
+    "sport": "padel",
+    "area": "Mirdif",
+    "levels": [
+      "new"
+    ],
+    "priceAed": 50,
+    "priceNote": "court share",
+    "levelNote": "Never played is fine",
+    "description": "A patient group for first-timers. The first 20 minutes cover the basics.",
+    "whatToBring": "Trainers. Rackets provided.",
+    "ladiesOnly": false,
+    "setting": "both",
+    "schedule": [
+      {
+        "weekday": 5,
+        "time": "18:00",
+        "title": "Learn and play",
+        "note": "First-timers",
+        "place": "Mirdif Sports Hub, court 2",
+        "capacity": 12
+      }
+    ]
+  },
+  {
+    "key": "kbf",
+    "name": "Kite Beach Sunrise Flow",
+    "sport": "yoga",
+    "area": "Jumeirah",
+    "levels": [
+      "new",
+      "some",
+      "regular"
+    ],
+    "priceAed": 0,
+    "priceNote": null,
+    "levelNote": "Open level",
+    "description": "An hour of yoga on the sand as the sun comes up. Bring a towel if you do not have a mat.",
+    "whatToBring": "Mat or towel, water.",
+    "ladiesOnly": false,
+    "setting": "outdoor",
+    "schedule": [
+      {
+        "weekday": 6,
+        "time": "06:45",
+        "title": "Sunrise flow",
+        "note": "Open level",
+        "place": "Kite Beach, north end by the showers",
+        "capacity": null
+      },
+      {
+        "weekday": 3,
+        "time": "06:30",
+        "title": "Stretch and breathe",
+        "note": "Gentle",
+        "place": "Kite Beach, north end by the showers",
+        "capacity": null
+      }
+    ]
+  },
+  {
+    "key": "mpp",
+    "name": "Marina Mat Pilates in the Park",
+    "sport": "yoga",
+    "area": "Marina",
+    "levels": [
+      "new",
+      "some"
+    ],
+    "priceAed": 20,
+    "priceNote": "towards the instructor",
+    "levelNote": "Beginner friendly",
+    "description": "Mat pilates on the grass with a small speaker and a patient teacher.",
+    "whatToBring": "Mat, water.",
+    "ladiesOnly": true,
+    "setting": "outdoor",
+    "schedule": [
+      {
+        "weekday": 1,
+        "time": "18:30",
+        "title": "Mat pilates",
+        "note": "Beginner friendly",
+        "place": "Marina Promenade lawn",
+        "capacity": null
+      }
+    ]
+  },
+  {
+    "key": "hsy",
+    "name": "Hills Sunset Yoga",
+    "sport": "yoga",
+    "area": "Dubai Hills",
+    "levels": [
+      "new",
+      "some",
+      "regular"
+    ],
+    "priceAed": 0,
+    "priceNote": null,
+    "levelNote": "Open level",
+    "description": "A new group that started this month. Slow evening practice on the park lawn.",
+    "whatToBring": "Mat, water.",
+    "ladiesOnly": false,
+    "setting": "outdoor",
+    "schedule": [
+      {
+        "weekday": 4,
+        "time": "18:00",
+        "title": "Sunset practice",
+        "note": "Open level",
+        "place": "Dubai Hills Park, east lawn",
+        "capacity": null
+      }
+    ]
+  },
+  {
+    "key": "kbv",
+    "name": "Kite Beach Volleyball Social",
+    "sport": "volleyball",
+    "area": "Jumeirah",
+    "levels": [
+      "new",
+      "some",
+      "regular"
+    ],
+    "priceAed": 0,
+    "priceNote": null,
+    "levelNote": "Mixed level",
+    "description": "Beach volleyball on the public courts at sunset. Teams are mixed on the night, so come alone or bring friends.",
+    "whatToBring": "Water and sunscreen. Balls provided.",
+    "ladiesOnly": false,
+    "setting": "outdoor",
+    "schedule": [
+      {
+        "weekday": 3,
+        "time": "18:30",
+        "title": "Sunset games",
+        "note": "Mixed level",
+        "place": "Kite Beach, volleyball courts by the skate park",
+        "capacity": 24
+      },
+      {
+        "weekday": 6,
+        "time": "08:00",
+        "title": "Morning 4s",
+        "note": "Some experience",
+        "place": "Kite Beach, volleyball courts by the skate park",
+        "capacity": 16
+      }
+    ]
+  },
+  {
+    "key": "mbv",
+    "name": "Marina Beach Volley Beginners",
+    "sport": "volleyball",
+    "area": "Marina",
+    "levels": [
+      "new",
+      "some"
+    ],
+    "priceAed": 0,
+    "priceNote": null,
+    "levelNote": "Never played is fine",
+    "description": "A relaxed group for people learning the basics. The first half hour is drills, then easy games.",
+    "whatToBring": "Water. Bare feet on the sand.",
+    "ladiesOnly": false,
+    "setting": "outdoor",
+    "schedule": [
+      {
+        "weekday": 1,
+        "time": "18:00",
+        "title": "Learn and play",
+        "note": "First-timers",
+        "place": "JBR Beach, courts by The Walk",
+        "capacity": 18
+      }
+    ]
+  },
+  {
+    "key": "mbb",
+    "name": "Marina Streetball Social",
+    "sport": "basketball",
+    "area": "Marina",
+    "levels": [
+      "new",
+      "some",
+      "regular"
+    ],
+    "priceAed": 0,
+    "priceNote": null,
+    "levelNote": "Pick-up games, all levels",
+    "description": "Pick-up games on the outdoor courts after sunset. Teams are picked on the night, so come alone or bring friends.",
+    "whatToBring": "Water and basketball shoes. Balls provided.",
+    "ladiesOnly": false,
+    "setting": "outdoor",
+    "schedule": [
+      {
+        "weekday": 2,
+        "time": "19:30",
+        "title": "Sunset pick-up",
+        "note": "All levels",
+        "place": "Marina outdoor courts, by the tram stop",
+        "capacity": 20
+      },
+      {
+        "weekday": 5,
+        "time": "18:00",
+        "title": "Weekend runs",
+        "note": "Some experience",
+        "place": "Marina outdoor courts, by the tram stop",
+        "capacity": 20
+      }
+    ]
+  },
+  {
+    "key": "dhb",
+    "name": "Dubai Hills Indoor Hoops",
+    "sport": "basketball",
+    "area": "Dubai Hills",
+    "levels": [
+      "some",
+      "regular"
+    ],
+    "priceAed": 35,
+    "priceNote": "court share",
+    "levelNote": "Played before, full-court 5-on-5",
+    "description": "Air-conditioned full-court games all year round. A short skills warm-up, then rotating 5-on-5.",
+    "whatToBring": "Non-marking shoes, plus a light and a dark shirt.",
+    "ladiesOnly": false,
+    "setting": "indoor",
+    "schedule": [
+      {
+        "weekday": 3,
+        "time": "20:00",
+        "title": "Full-court 5s",
+        "note": "Some experience",
+        "place": "Dubai Hills sports hall, court 1",
+        "capacity": 20
+      }
+    ]
+  },
+  {
+    "key": "dhf",
+    "name": "Dubai Hills Sunday Football",
+    "sport": "football",
+    "area": "Dubai Hills",
+    "levels": [
+      "some",
+      "regular"
+    ],
+    "priceAed": 40,
+    "priceNote": "pitch share",
+    "levelNote": "7-a-side, friendly",
+    "description": "7-a-side on a full-size grass pitch, split into two games. Teams are balanced on the night; bibs and balls provided.",
+    "whatToBring": "Boots or astro shoes, shin pads and water.",
+    "ladiesOnly": false,
+    "setting": "outdoor",
+    "schedule": [
+      {
+        "weekday": 0,
+        "time": "19:00",
+        "title": "7-a-side",
+        "note": "Friendly",
+        "place": "Dubai Hills Park, football pitch",
+        "capacity": 28
+      }
+    ]
+  },
+  {
+    "key": "jbf",
+    "name": "Jumeirah Beach Football",
+    "sport": "football",
+    "area": "Jumeirah",
+    "levels": [
+      "new",
+      "some",
+      "regular"
+    ],
+    "priceAed": 0,
+    "priceNote": null,
+    "levelNote": "Open, mixed teams",
+    "description": "Barefoot games on the sand at sunrise. Mixed teams, short games and plenty of breaks.",
+    "whatToBring": "Water and sunscreen. Bare feet on the sand.",
+    "ladiesOnly": false,
+    "setting": "outdoor",
+    "schedule": [
+      {
+        "weekday": 6,
+        "time": "07:00",
+        "title": "Beach games",
+        "note": "Open level",
+        "place": "Kite Beach, sand pitch by the lifeguard tower",
+        "capacity": null
+      }
+    ]
+  },
+  {
+    "key": "jif",
+    "name": "JVC Five-a-Side Social",
+    "sport": "futsal",
+    "area": "JVC",
+    "levels": [
+      "new",
+      "some"
+    ],
+    "priceAed": 45,
+    "priceNote": "pitch share",
+    "levelNote": "5-a-side, never played is fine",
+    "description": "Indoor 5-a-side in an air-conditioned hall. Short games and rolling subs, with a mixed beginners' game first.",
+    "whatToBring": "Indoor or astro shoes, and water.",
+    "ladiesOnly": false,
+    "setting": "indoor",
+    "schedule": [
+      {
+        "weekday": 1,
+        "time": "20:00",
+        "title": "5-a-side",
+        "note": "Beginners first",
+        "place": "JVC indoor sports hall, pitch 2",
+        "capacity": 20
+      },
+      {
+        "weekday": 4,
+        "time": "20:30",
+        "title": "5-a-side",
+        "note": "Some experience",
+        "place": "JVC indoor sports hall, pitch 2",
+        "capacity": 20
+      }
+    ]
+  },
+  {
+    "key": "mif",
+    "name": "Mirdif Indoor 5s",
+    "sport": "futsal",
+    "area": "Mirdif",
+    "levels": [
+      "some",
+      "regular"
+    ],
+    "priceAed": 40,
+    "priceNote": "pitch share",
+    "levelNote": "5-a-side, regular players",
+    "description": "Competitive but friendly indoor 5-a-side, with a small weekly league table.",
+    "whatToBring": "Indoor shoes, plus a light and a dark shirt.",
+    "ladiesOnly": false,
+    "setting": "indoor",
+    "schedule": [
+      {
+        "weekday": 3,
+        "time": "21:00",
+        "title": "League night",
+        "note": "Regular players",
+        "place": "Mirdif indoor arena, pitch A",
+        "capacity": 25
+      }
+    ]
+  },
+  {
+    "key": "aqr",
+    "name": "Al Qudra Dawn Riders",
+    "sport": "cycling",
+    "area": "JVC",
+    "levels": [
+      "some",
+      "regular"
+    ],
+    "priceAed": 0,
+    "priceNote": null,
+    "levelNote": "Steady 28–32 km/h",
+    "description": "Road rides on the Al Qudra track before the heat. One loop at a steady pace, with a regroup at the halfway shade stop.",
+    "whatToBring": "Road bike, helmet, lights and two bottles of water.",
+    "ladiesOnly": false,
+    "setting": "outdoor",
+    "schedule": [
+      {
+        "weekday": 6,
+        "time": "05:30",
+        "title": "Long loop",
+        "note": "50 km, steady",
+        "place": "Al Qudra Cycle Track, Bab Al Shams start",
+        "capacity": null
+      },
+      {
+        "weekday": 3,
+        "time": "05:45",
+        "title": "Midweek spin",
+        "note": "30 km, social pace",
+        "place": "Al Qudra Cycle Track, Bab Al Shams start",
+        "capacity": null
+      }
+    ]
+  },
+  {
+    "key": "nsr",
+    "name": "Nad Al Sheba Night Riders",
+    "sport": "cycling",
+    "area": "Mirdif",
+    "levels": [
+      "new",
+      "some"
+    ],
+    "priceAed": 0,
+    "priceNote": "bike hire on site",
+    "levelNote": "No-drop, easy pace",
+    "description": "Evening laps on the lit, car-free cycle park. No one gets dropped, and the ride leader waits at every lap.",
+    "whatToBring": "Helmet and water. Hire bikes are available at the park.",
+    "ladiesOnly": false,
+    "setting": "outdoor",
+    "schedule": [
+      {
+        "weekday": 2,
+        "time": "19:30",
+        "title": "Evening laps",
+        "note": "Easy pace",
+        "place": "Nad Al Sheba Cycle Park, main entrance",
+        "capacity": null
+      }
+    ]
+  },
+  {
+    "key": "acr",
+    "name": "Corniche Sunrise Runners",
+    "sport": "running",
+    "area": "Corniche",
+    "levels": [
+      "new",
+      "some",
+      "regular"
+    ],
+    "priceAed": 0,
+    "priceNote": null,
+    "levelNote": "Pace groups from 5:30 to 7:30 per km",
+    "description": "Flat runs along the Corniche before the heat, with a walk-run group for beginners. Breakfast after on Fridays.",
+    "whatToBring": "Water. Showers at the beach club for a small fee.",
+    "ladiesOnly": false,
+    "setting": "outdoor",
+    "schedule": [
+      {
+        "weekday": 2,
+        "time": "05:45",
+        "title": "6 km easy",
+        "note": "All paces",
+        "place": "Corniche promenade, by the Lake Park entrance",
+        "capacity": null
+      },
+      {
+        "weekday": 5,
+        "time": "06:00",
+        "title": "Long run",
+        "note": "10–14 km",
+        "place": "Corniche promenade, by the Lake Park entrance",
+        "capacity": null
+      }
+    ]
+  },
+  {
+    "key": "yrc",
+    "name": "Yas Tuesday Riders",
+    "sport": "cycling",
+    "area": "Yas Island",
+    "levels": [
+      "new",
+      "some",
+      "regular"
+    ],
+    "priceAed": 0,
+    "priceNote": null,
+    "levelNote": "No-drop groups by speed",
+    "description": "Evening laps on the circuit when it opens to cyclists. Three speed groups, and nobody rides alone.",
+    "whatToBring": "Helmet, lights and water. Bike hire on site.",
+    "ladiesOnly": false,
+    "setting": "outdoor",
+    "schedule": [
+      {
+        "weekday": 2,
+        "time": "18:30",
+        "title": "Circuit laps",
+        "note": "Three speed groups",
+        "place": "Yas Marina Circuit, cyclists' entrance",
+        "capacity": null
+      }
+    ]
+  },
+  {
+    "key": "sbv",
+    "name": "Saadiyat Beach Volley",
+    "sport": "volleyball",
+    "area": "Saadiyat",
+    "levels": [
+      "new",
+      "some"
+    ],
+    "priceAed": 0,
+    "priceNote": null,
+    "levelNote": "Mixed level",
+    "description": "Relaxed sunset games on the public beach courts. Teams are mixed on the night.",
+    "whatToBring": "Water and sunscreen. Balls provided.",
+    "ladiesOnly": false,
+    "setting": "outdoor",
+    "schedule": [
+      {
+        "weekday": 4,
+        "time": "17:30",
+        "title": "Sunset games",
+        "note": "Mixed level",
+        "place": "Saadiyat public beach, volleyball courts",
+        "capacity": 18
+      }
+    ]
+  },
+  {
+    "key": "rip",
+    "name": "Reem Island Padel Social",
+    "sport": "padel",
+    "area": "Al Reem Island",
+    "levels": [
+      "some",
+      "regular"
+    ],
+    "priceAed": 55,
+    "priceNote": "court share",
+    "levelNote": "Rotating doubles, intermediate",
+    "description": "Rotating doubles every Wednesday, so you play with and against new people each round.",
+    "whatToBring": "Racket (spares available) and indoor shoes.",
+    "ladiesOnly": false,
+    "setting": "indoor",
+    "schedule": [
+      {
+        "weekday": 3,
+        "time": "20:00",
+        "title": "Americano",
+        "note": "Intermediate",
+        "place": "Reem Island padel club, courts 2–4",
+        "capacity": 16
+      }
+    ]
+  },
+  {
+    "key": "kcf",
+    "name": "Khalifa City Five-a-Side",
+    "sport": "futsal",
+    "area": "Khalifa City",
+    "levels": [
+      "new",
+      "some",
+      "regular"
+    ],
+    "priceAed": 35,
+    "priceNote": "pitch share",
+    "levelNote": "5-a-side, all levels",
+    "description": "Friendly indoor 5-a-side for regulars and newcomers alike. Teams are reshuffled every 10 minutes.",
+    "whatToBring": "Indoor or astro shoes, and water.",
+    "ladiesOnly": false,
+    "setting": "indoor",
+    "schedule": [
+      {
+        "weekday": 6,
+        "time": "19:00",
+        "title": "5-a-side",
+        "note": "All levels",
+        "place": "Khalifa City indoor pitch, pitch 1",
+        "capacity": 20
+      }
+    ]
+  },
+  {
+    "key": "jlr",
+    "name": "Jumeirah Ladies Run Club",
+    "sport": "running",
+    "area": "Jumeirah",
+    "levels": [
+      "new",
+      "some",
+      "regular"
+    ],
+    "priceAed": 0,
+    "priceNote": null,
+    "levelNote": "Walk-run to 6:00 per km",
+    "description": "A women-only run club with a walk-run group, so nobody runs alone. Coffee together after every session.",
+    "whatToBring": "Water. Lockers at the beach club for a small fee.",
+    "ladiesOnly": true,
+    "setting": "outdoor",
+    "schedule": [
+      {
+        "weekday": 1,
+        "time": "06:00",
+        "title": "5 km easy",
+        "note": "All paces",
+        "place": "Jumeirah Beach Road, by Sunset Mall",
+        "capacity": null
+      },
+      {
+        "weekday": 4,
+        "time": "18:30",
+        "title": "Sunset 5 km",
+        "note": "All paces",
+        "place": "Jumeirah Beach Road, by Sunset Mall",
+        "capacity": null
+      }
+    ]
+  },
+  {
+    "key": "dlp",
+    "name": "Dubai Hills Ladies Padel",
+    "sport": "padel",
+    "area": "Dubai Hills",
+    "levels": [
+      "new",
+      "some"
+    ],
+    "priceAed": 50,
+    "priceNote": "court share",
+    "levelNote": "Beginner and improver doubles",
+    "description": "Women-only padel with a coach-led warm-up, then mixed-level doubles. Rackets to borrow for first-timers.",
+    "whatToBring": "Indoor shoes and water. Rackets available.",
+    "ladiesOnly": true,
+    "setting": "indoor",
+    "schedule": [
+      {
+        "weekday": 0,
+        "time": "19:00",
+        "title": "Ladies doubles",
+        "note": "Beginner friendly",
+        "place": "Dubai Hills padel courts, courts 1–3",
+        "capacity": 12
+      }
+    ]
+  },
+  {
+    "key": "kbb",
+    "name": "Kite Beach Boxing Bootcamp",
+    "sport": "boxing",
+    "area": "Jumeirah",
+    "levels": [
+      "new",
+      "some"
+    ],
+    "priceAed": 60,
+    "priceNote": "gloves and pads included",
+    "levelNote": "All levels, first-timers welcome",
+    "description": "Boxing fitness on the sand: pad work in pairs and conditioning rounds. No sparring and no contact.",
+    "whatToBring": "Water and a towel. Gloves and pads provided.",
+    "ladiesOnly": false,
+    "setting": "outdoor",
+    "schedule": [
+      {
+        "weekday": 2,
+        "time": "06:15",
+        "title": "Sunrise rounds",
+        "note": "All levels",
+        "place": "Kite Beach, by the outdoor gym",
+        "capacity": 16
+      },
+      {
+        "weekday": 6,
+        "time": "07:30",
+        "title": "Weekend bootcamp",
+        "note": "All levels",
+        "place": "Kite Beach, by the outdoor gym",
+        "capacity": 16
+      }
+    ]
+  },
+  {
+    "key": "dbx",
+    "name": "Downtown Box Fit",
+    "sport": "boxing",
+    "area": "Downtown",
+    "levels": [
+      "some",
+      "regular"
+    ],
+    "priceAed": 90,
+    "priceNote": "studio class",
+    "levelNote": "Some boxing experience helps",
+    "description": "Air-conditioned boxing fitness on bags and pads, with technique coaching. No sparring.",
+    "whatToBring": "Hand wraps (sold at the studio) and water.",
+    "ladiesOnly": false,
+    "setting": "indoor",
+    "schedule": [
+      {
+        "weekday": 1,
+        "time": "19:30",
+        "title": "Bags and pads",
+        "note": "Some experience",
+        "place": "Downtown boxing studio, Boulevard Plaza",
+        "capacity": 14
+      },
+      {
+        "weekday": 4,
+        "time": "19:30",
+        "title": "Technique and rounds",
+        "note": "Some experience",
+        "place": "Downtown boxing studio, Boulevard Plaza",
+        "capacity": 14
+      }
+    ]
+  },
+  {
+    "key": "jst",
+    "name": "Jumeirah Social Tennis",
+    "sport": "tennis",
+    "area": "Jumeirah",
+    "levels": [
+      "some",
+      "regular"
+    ],
+    "priceAed": 80,
+    "priceNote": "court share and new balls",
+    "levelNote": "Can rally; NTRP 2.5 to 4.0",
+    "description": "Rotating doubles after sunset, so you play with and against new people every set.",
+    "whatToBring": "Racket, tennis shoes and water. Balls provided.",
+    "ladiesOnly": false,
+    "setting": "outdoor",
+    "schedule": [
+      {
+        "weekday": 3,
+        "time": "19:00",
+        "title": "Doubles mixer",
+        "note": "Rally comfortably",
+        "place": "Jumeirah community tennis courts",
+        "capacity": 12
+      }
+    ]
+  },
+  {
+    "key": "dht",
+    "name": "Dubai Hills Tennis Clinic",
+    "sport": "tennis",
+    "area": "Dubai Hills",
+    "levels": [
+      "new",
+      "some"
+    ],
+    "priceAed": 120,
+    "priceNote": "coach-led group clinic",
+    "levelNote": "Beginners and improvers, coach-led",
+    "description": "Small-group clinics with a coach: drills for one hour, then short games. Four to six players per court.",
+    "whatToBring": "Tennis shoes and water. Rackets to borrow.",
+    "ladiesOnly": false,
+    "setting": "outdoor",
+    "schedule": [
+      {
+        "weekday": 0,
+        "time": "18:30",
+        "title": "Beginner clinic",
+        "note": "Never played is fine",
+        "place": "Dubai Hills Park tennis courts",
+        "capacity": 6
+      },
+      {
+        "weekday": 5,
+        "time": "08:00",
+        "title": "Improver clinic",
+        "note": "Some experience",
+        "place": "Dubai Hills Park tennis courts",
+        "capacity": 6
+      }
+    ]
+  },
+  {
+    "key": "mcc",
+    "name": "Marina Chess Circle",
+    "sport": "chess",
+    "area": "Marina",
+    "levels": [
+      "new",
+      "some",
+      "regular"
+    ],
+    "priceAed": 0,
+    "priceNote": null,
+    "levelNote": "All levels; boards and clocks provided",
+    "description": "Casual games over coffee on Tuesdays, and a friendly rapid tournament on Saturdays. Newcomers get paired with someone patient.",
+    "whatToBring": "Nothing. A notebook if you like to record games.",
+    "ladiesOnly": false,
+    "setting": "indoor",
+    "schedule": [
+      {
+        "weekday": 2,
+        "time": "19:30",
+        "title": "Casual games",
+        "note": "All levels",
+        "place": "Marina Walk café, upstairs room",
+        "capacity": 24
+      },
+      {
+        "weekday": 6,
+        "time": "10:00",
+        "title": "Rapid tournament",
+        "note": "10 minutes a side",
+        "place": "Marina Walk café, upstairs room",
+        "capacity": 24
+      }
+    ]
+  },
+  {
+    "key": "jpt",
+    "name": "Jumeirah Page Turners",
+    "sport": "books",
+    "area": "Jumeirah",
+    "levels": [
+      "new",
+      "some",
+      "regular"
+    ],
+    "priceAed": 0,
+    "priceNote": null,
+    "levelNote": "Read the book, or come anyway",
+    "description": "One book a month, chosen by members, and a relaxed evening talking about it. Plenty of people come having read half.",
+    "whatToBring": "The book, if you have it.",
+    "ladiesOnly": false,
+    "setting": "indoor",
+    "schedule": [
+      {
+        "weekday": 3,
+        "time": "19:30",
+        "title": "Book night",
+        "note": "This month: a novel picked by members",
+        "place": "Jumeirah community library, reading room",
+        "capacity": 18
+      }
+    ]
+  },
+  {
+    "key": "ksm",
+    "name": "Kite Beach Sunrise Meditation",
+    "sport": "meditation",
+    "area": "Jumeirah",
+    "levels": [
+      "new",
+      "some"
+    ],
+    "priceAed": 0,
+    "priceNote": null,
+    "levelNote": "No experience needed",
+    "description": "Thirty minutes of guided meditation on the sand before the city wakes up, then tea. Sit on a mat, a towel or a chair.",
+    "whatToBring": "A mat or towel. Tea is provided.",
+    "ladiesOnly": false,
+    "setting": "outdoor",
+    "schedule": [
+      {
+        "weekday": 5,
+        "time": "06:15",
+        "title": "Guided sit",
+        "note": "30 minutes",
+        "place": "Kite Beach, by the lifeguard tower",
+        "capacity": 30
+      },
+      {
+        "weekday": 0,
+        "time": "06:15",
+        "title": "Breathwork and sit",
+        "note": "40 minutes",
+        "place": "Kite Beach, by the lifeguard tower",
+        "capacity": 30
+      }
+    ]
+  },
+  {
+    "key": "dos",
+    "name": "Downtown Open Studio",
+    "sport": "painting",
+    "area": "Downtown",
+    "levels": [
+      "new",
+      "some",
+      "regular"
+    ],
+    "priceAed": 150,
+    "priceNote": "canvas, paints and coffee",
+    "levelNote": "Never painted is fine",
+    "description": "An open studio evening with a short demo, then everyone paints their own piece. An artist walks round and helps.",
+    "whatToBring": "Clothes you can get paint on.",
+    "ladiesOnly": false,
+    "setting": "indoor",
+    "schedule": [
+      {
+        "weekday": 4,
+        "time": "19:00",
+        "title": "Open studio",
+        "note": "Acrylics this month",
+        "place": "Downtown studio space, level 2",
+        "capacity": 14
+      }
+    ]
+  },
+  {
+    "key": "jcc",
+    "name": "JVC Clay Collective",
+    "sport": "pottery",
+    "area": "JVC",
+    "levels": [
+      "new",
+      "some"
+    ],
+    "priceAed": 180,
+    "priceNote": "clay, glazing and firing",
+    "levelNote": "Beginners on the wheel",
+    "description": "Two hours on the wheel with a potter guiding a small group. Your pieces are glazed and fired, ready to collect in two weeks.",
+    "whatToBring": "Short nails help. Aprons provided.",
+    "ladiesOnly": false,
+    "setting": "indoor",
+    "schedule": [
+      {
+        "weekday": 6,
+        "time": "15:00",
+        "title": "Wheel class",
+        "note": "Beginners",
+        "place": "JVC community studio",
+        "capacity": 8
+      },
+      {
+        "weekday": 1,
+        "time": "19:00",
+        "title": "Open practice",
+        "note": "Some experience",
+        "place": "JVC community studio",
+        "capacity": 8
+      }
+    ]
+  },
+  {
+    "key": "ssw",
+    "name": "Saadiyat Sketch Walk",
+    "sport": "painting",
+    "area": "Saadiyat",
+    "levels": [
+      "new",
+      "some",
+      "regular"
+    ],
+    "priceAed": 0,
+    "priceNote": null,
+    "levelNote": "All levels; just bring a pencil",
+    "description": "A slow morning walk with stops to sketch the buildings and the sea. Share what you drew over coffee at the end.",
+    "whatToBring": "A sketchbook and a pencil. Spares available.",
+    "ladiesOnly": false,
+    "setting": "outdoor",
+    "schedule": [
+      {
+        "weekday": 6,
+        "time": "08:00",
+        "title": "Sketch walk",
+        "note": "About 2 hours",
+        "place": "Saadiyat, by the beach entrance",
+        "capacity": 20
+      }
+    ]
+  },
+  {
+    "key": "ccc",
+    "name": "Corniche Chess Club",
+    "sport": "chess",
+    "area": "Corniche",
+    "levels": [
+      "some",
+      "regular"
+    ],
+    "priceAed": 0,
+    "priceNote": null,
+    "levelNote": "Know the rules; rated players welcome",
+    "description": "Weekly blitz and longer games, with a short lesson for improvers first.",
+    "whatToBring": "Nothing.",
+    "ladiesOnly": false,
+    "setting": "indoor",
+    "schedule": [
+      {
+        "weekday": 3,
+        "time": "20:00",
+        "title": "Blitz night",
+        "note": "5 minutes a side",
+        "place": "Corniche café, back room",
+        "capacity": 20
+      }
+    ]
+  }
+]
