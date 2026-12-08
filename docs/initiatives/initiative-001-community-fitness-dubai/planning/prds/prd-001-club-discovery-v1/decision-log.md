@@ -57,3 +57,4 @@ parent: prd.md
 | D40 | 2026-12-08 | A streak week runs Monday to Sunday in the club's city time | Decision | Founder | |
 | D41 | 2026-12-08 | The pilot is Dubai only; Abu Dhabi is kept in the data but not listed | Decision | Founder | Answers the open question on Abu Dhabi |
 | D42 | 2026-12-08 | When the organiser has checked a session in, their check-in decides attendance; otherwise the member's "I went" counts | Decision | Founder | Refines D12 |
+| D43 | 2026-12-08 | No payments in the app; an organiser can add their club's own payment link, and members are sent there | Decision | Founder | Keeps D2 |

@@ -472,14 +472,15 @@ Nothing in the design needs to change shape between these stages. Scaling means 
 
 ## 8. Decisions
 
-Answered by the founder on 2026-12-08 (D39 to D42):
+Answered by the founder on 2026-12-08 (D39 to D43):
 
 1. **Pillars stay.** `activity_pillars` (Mind, Body, Soul) and non-sport clubs such as chess and books stay in the model.
 2. **A streak week runs Monday to Sunday** in the club's city time.
 3. **The pilot is Dubai only.** Abu Dhabi stays in the data with `cities.is_live = false`, and its clubs are not listed.
 4. **The organiser's check-in wins.** "I went" counts only when the organiser hasn't checked the session in.
 
-Defaults used until the founder says otherwise:
+5. **No payments in the app.** An organiser can add their club's own payment link (`clubs.payment_url`), for example Ziina or Stripe, and members are sent there (D43).
 
-5. Women-only is a yes/no (`clubs.women_only`).
-6. V1 takes no payments; a club can link out with `clubs.payment_url` (D2).
+Default used until the founder says otherwise:
+
+6. "Ladies only" is a single on/off setting on a club (`clubs.women_only`). Other "who it's for" labels can be added later as a list.
