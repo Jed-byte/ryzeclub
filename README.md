@@ -52,6 +52,7 @@ Everything is under `docs/initiatives/initiative-001-community-fitness-dubai/`.
 | `planning/prds/prd-001-club-discovery-v1/ux/ux-spec.md` | The six design flows and the visual direction |
 | `planning/prds/prd-001-club-discovery-v1/ux/flows/` | Detailed design for each flow |
 | `planning/prds/prd-001-club-discovery-v1/ux/explorations/` | Competitor review and the three visual directions |
+| `planning/architecture/data-model.md` | Database design (ERD) for the real app, for review |
 
 ## Status
 
