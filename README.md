@@ -30,7 +30,7 @@ Also in the member app: tap a session time straight from a club card, filter by 
 
 With **Demo → With later phases**, Find has two tabs, **Clubs** and **Plans**, and Home has "Make or join a plan". A plan is anything that isn't a club: a chess match, a squash court, a yacht day, a reading meetup. "Make a plan" asks who it's for (find new people, or just my mates) and what kind (play something, with a level where the activity has one, or do something together). Plans can be free or split a cost (each person pays their share plus AED 3; paid means committed unless someone takes their spot). Hosts invite people by WhatsApp, Instagram, a copied link or from their friends, review requests with each person's profile, level and reliability record, and answer "Would you host them again?" afterwards. My week shows only your plans. Profile → Friends lets you add people you've met, share your friend link or QR code, or add someone by Instagram handle; friends show when they're going to the same session. In the organiser app, Club → Money shows what members paid, Ryze's fee (10% for members who found you on Ryze, 5% for members from your invite link) and what you receive.
 
-Use the **Demo** button at the top to skip ahead in time, become an organiser, switch colour theme (Lemon, Scarlet, Watermelon, Court, Kinetic, Seal), or reset. A theme can also be opened from a link, for example `?theme=court`.
+Use the **Demo** button at the top to skip ahead in time, become an organiser, or reset.
 
 ### What is not real
 

@@ -24,10 +24,6 @@
   const pillarOf = (sport) => Object.keys(PILLARS).find((k) => PILLARS[k].sports.includes(sport));
   const LEVELS = { new: 'New to it', some: 'Some experience', regular: 'Regular' };
   const DAY = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
-  // Colour themes for Demo: [key, label, swatches: brand, background, button]. Button colours are kept for actions only.
-  // Seal is the default; the others stay here to compare.
-  const THEMES = [['seal', 'Seal', ['#072D59', '#DBF2FC', '#FD6E88']], ['', 'Lemon', ['#0E2C7C', '#FEF7D6', '#0E2C7C']], ['scarlet', 'Scarlet', ['#03203D', '#EAF2F9', '#D1262B']],
-    ['watermelon', 'Watermelon', ['#474329', '#F0E5DB', '#FC75B4']], ['court', 'Court', ['#0D56CA', '#F4EEF5', '#FD8270']], ['kinetic', 'Kinetic', ['#7E100D', '#FEFEFE', '#FEF650']]];
   const DAYL = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
   const MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
   const PEOPLE = ['Layla H.', 'Omar S.', 'Sana K.', 'Jonas P.', 'Mei L.', 'Farah A.', 'Tom R.', 'Aisha N.', 'Diego M.', 'Priya V.', 'Hassan B.', 'Chloe D.', 'Ravi T.', 'Noor E.', 'Sam W.', 'Yuki O.', 'Maria G.', 'Khalid Z.', 'Anna F.', 'Luca C.', 'Zara I.', 'Ben J.', 'Reem Q.', 'Ivan U.'];
@@ -692,7 +688,7 @@
   // Home opens on a real session with faces, so newcomers see people before a list of clubs.
   // Home's "This week": one club per pillar. Each is the club with the soonest session that still has
   // spots, near your area when we know it; ties rotate daily so no single club is always on top.
-  // Demo can pin a club to the top, to see how each colour theme looks with different photos.
+  // Demo can pin a club to the top, to see how it looks with different photos.
   function featured() {
     const area = (S.user && S.user.pro && S.user.pro.area) || (S.quiz && S.quiz.area) || '';
     const day = ymd(now()); const city = (area && (area.startsWith('Anywhere in ') ? area.slice(12) : cityOf(area))) || 'Dubai';
@@ -1986,8 +1982,6 @@
     ${S.mode === 'org' ? '<button class="btn ghost block" data-act="tomember">Switch to the member app</button>' : ''}
     <label class="cap" for="d-feat">Top club on Home</label>
     <select id="d-feat" data-feat="1"><option value="">Automatic (soonest with spots)</option>${Object.entries(PILLARS).map(([k, p]) => `<optgroup label="${p.name}">${CLUBS.filter((c) => pillarOf(c.sport) === k).map((c) => `<option value="${c.id}" ${S.feat === c.id ? 'selected' : ''}>${esc(c.name)}</option>`).join('')}</optgroup>`).join('')}</select>
-    <span class="cap">Colour theme</span>
-    <div class="seg themes" role="group" aria-label="Colour theme">${THEMES.map(([k, l, sw]) => `<button class="${(document.documentElement.dataset.theme || '') === k ? 'on' : ''}" data-act="theme" data-val="${k}" aria-pressed="${(document.documentElement.dataset.theme || '') === k}"><span class="sw" aria-hidden="true">${sw.map((c) => `<i style="background:${c}"></i>`).join('')}</span>${l}</button>`).join('')}</div>
     <span class="cap">Start again</span>
     <button class="btn ghost block" data-act="d-reset">Reset the prototype</button>
     <p class="mut xs">"Skip" needs an RSVP first. After an 11-week streak, your next "I went" earns the 12-week milestone, and you can post photos to your first club (members need 5 sessions with a club).</p>
@@ -2301,9 +2295,7 @@
     'd-week': needUser(() => { endWeek(); stack = []; go('me', {}, true); }),
     'd-11': needUser(() => { const cid = S.follows[0] || 'mdr'; S.clubWeeks[cid] = Math.max(S.clubWeeks[cid] || 0, 11); S.streak = 11; S.longest = Math.max(S.longest, 11); S.total = Math.max(S.total, 22); S.weekDone = false; ['s1', 'w4'].forEach((b) => { if (!S.badges.includes(b)) S.badges.push(b); }); save(); stack = []; go('me', {}, true); }),
     'd-org': needUser(() => { const ids = Object.keys(S.claims); const list = ids.length ? ids : S.manage.length ? [] : ['mdr']; list.forEach((id) => { if (!S.manage.includes(id)) S.manage.push(id); delete S.claims[id]; }); if (list.length) { S.orgClub = list[0]; say(`You now manage ${club(list[0]).name}.`); } A.toorg({ id: S.orgClub }); }),
-    // Try the colour themes; the choice is kept on this device.
     dlater: (d) => { S.later = !!d.val; save(); haptic('tap'); render(); },
-    theme: (d) => { if (d.val) document.documentElement.dataset.theme = d.val; else delete document.documentElement.dataset.theme; try { localStorage.setItem('ryze-theme-v2', d.val || 'lemon'); } catch (e) { /* ignore */ } haptic('tap'); render(); },
     'd-reset': () => { S = fresh(); save(); applyEdits(); stack = []; filt = { pillar: '', sport: '', area: '', day: '', time: '', level: '', price: '', venue: '', who: '' }; go('home', {}, true); }
   };
 
